@@ -50,11 +50,11 @@
   });
 })();
 
-// Countdown to the ceremony (home page)
+// Countdown to guest arrival (home page)
 (function () {
   var el = document.getElementById('countdown');
   if (!el) return;
-  var target = new Date('2027-01-02T16:30:00-05:00').getTime();
+  var target = new Date('2027-01-02T16:00:00-05:00').getTime();
   var cells = {
     days: document.getElementById('cd-days'),
     hours: document.getElementById('cd-hours'),
